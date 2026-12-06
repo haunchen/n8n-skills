@@ -99,7 +99,7 @@
 ## 參考資源
 
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
-- [Node.js Security Best Practices](https://nodejs.org/en/docs/guides/security/)
+- [Node.js Security Best Practices](https://nodejs.org/en/learn/getting-started/security-best-practices/)
 - [npm Security](https://docs.npmjs.com/about-security-audits)
 - [GitHub Security](https://docs.github.com/en/code-security)
 
