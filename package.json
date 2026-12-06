@@ -1,6 +1,6 @@
 {
   "name": "n8n-skills",
-  "version": "2.23.0",
+  "version": "2.24.0",
   "description": "n8n workflow automation skill pack for AI assistants",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -43,11 +43,11 @@
   },
   "homepage": "https://github.com/haunchen/n8n-skills#readme",
   "dependencies": {
-    "@n8n/n8n-nodes-langchain": "^2.38.2",
-    "n8n": "^2.38.7",
-    "n8n-core": "^2.16.1",
-    "n8n-nodes-base": "^2.15.1",
-    "n8n-workflow": "^2.16.0",
+    "@n8n/n8n-nodes-langchain": "^3.4.3",
+    "n8n": "^2.50.7",
+    "n8n-core": "^3.4.3",
+    "n8n-nodes-base": "^3.4.3",
+    "n8n-workflow": "^3.4.2",
     "simple-git": "^3.29.0"
   },
   "devDependencies": {
