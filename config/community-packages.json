@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-07-05T01:03:23.802Z",
+  "lastUpdated": "2026-12-06T07:08:14.406Z",
   "limit": 30,
   "packages": [
     {
@@ -11,6 +11,195 @@
       "version": "1.0.4",
       "maintainer": "oriondesign",
       "repository": "git+https://github.com/oriondesign2015/n8n-nodes-evolution-api.git"
+    },
+    {
+      "name": "@elevenlabs/n8n-nodes-elevenlabs",
+      "description": "Official ElevenLabs node for n8n",
+      "category": "ai-tools",
+      "npmUrl": "https://www.npmjs.com/package/@elevenlabs/n8n-nodes-elevenlabs",
+      "version": "0.2.4",
+      "maintainer": "GitHub Actions",
+      "repository": "git+https://github.com/elevenlabs/elevenlabs-n8n.git"
+    },
+    {
+      "name": "n8n-nodes-chatwoot",
+      "description": "This is an n8n community node. It lets you use ChatWoot in your n8n workflows.",
+      "category": "communication",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-chatwoot",
+      "version": "0.1.40",
+      "maintainer": "hugodeco",
+      "repository": "git+https://github.com/sufficit/n8n-nodes-chatwoot.git"
+    },
+    {
+      "name": "n8n-nodes-palatine-speech",
+      "description": "n8n node for integrating Palatine Speech API into workflow",
+      "category": "ai-tools",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-palatine-speech",
+      "version": "1.2.1",
+      "maintainer": "GitHub Actions",
+      "repository": "git+https://github.com/PalatineVision/n8n-nodes-palatine-speech.git"
+    },
+    {
+      "name": "n8n-nodes-text-manipulation",
+      "description": "This node allows to modify texts.",
+      "category": "data-processing",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-text-manipulation",
+      "version": "1.4.0",
+      "maintainer": "lublak",
+      "repository": "git+https://github.com/lublak/n8n-nodes-text-manipulation.git"
+    },
+    {
+      "name": "n8n-nodes-document-generator",
+      "description": "This node creates dynamic content for documents or emails with Handlebars templates",
+      "category": "communication",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-document-generator",
+      "version": "1.0.10",
+      "maintainer": "mcolomer",
+      "repository": "git+https://github.com/n8nhackers/n8n-nodes-document-generator.git"
+    },
+    {
+      "name": "n8n-nodes-mcp",
+      "description": "MCP nodes for n8n ",
+      "category": "ai-tools",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-mcp",
+      "version": "0.1.37",
+      "maintainer": "GitHub Actions",
+      "repository": "git+https://github.com/nerding-io/n8n-nodes-mcp.git"
+    },
+    {
+      "name": "n8n-nodes-kommo",
+      "description": "n8n node for Kommo Api",
+      "category": "utilities",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-kommo",
+      "version": "0.0.16",
+      "maintainer": "yatolstoy",
+      "repository": "git+https://github.com/yatolstoy/n8n-node-kommo.git"
+    },
+    {
+      "name": "@apify/n8n-nodes-apify",
+      "description": "n8n nodes for Apify",
+      "category": "utilities",
+      "npmUrl": "https://www.npmjs.com/package/@apify/n8n-nodes-apify",
+      "version": "0.9.1",
+      "maintainer": "GitHub Actions",
+      "repository": "git+https://github.com/apify/n8n-nodes-apify.git"
+    },
+    {
+      "name": "n8n-nodes-elevenlabs",
+      "description": "Complete implementation of ElevenLabs AI voice generation into n8n workflows.",
+      "category": "ai-tools",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-elevenlabs",
+      "version": "0.0.6",
+      "maintainer": "n8ninja",
+      "repository": "git+https://github.com/n8n-ninja/n8n-nodes-elevenlabs.git"
+    },
+    {
+      "name": "n8n-nodes-deepseek",
+      "description": "A user-friendly DeepSeek AI node, similar to OpenAI, designed to enhance your workflow. npm link: https://www.npmjs.com/package/n8n-nodes-deepseek",
+      "category": "ai-tools",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-deepseek",
+      "version": "1.0.6",
+      "maintainer": "rubickecho",
+      "repository": "git+https://github.com/rubickecho/n8n-deepseek.git"
+    },
+    {
+      "name": "n8n-nodes-cronlytic",
+      "description": "n8n community node for Cronlytic advanced cron scheduling",
+      "category": "utilities",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-cronlytic",
+      "version": "0.1.4",
+      "maintainer": "cronlytic",
+      "repository": "git+https://github.com/Cronlytic/n8n-nodes-cronlytic.git"
+    },
+    {
+      "name": "n8n-nodes-firecrawl",
+      "description": "FireCrawl nodes for n8n",
+      "category": "web-scraping",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-firecrawl",
+      "version": "0.3.0",
+      "maintainer": "minhlucvan",
+      "repository": "git+https://github.com/minhlucvan/n8n-nodes-firecrawl.git"
+    },
+    {
+      "name": "@bufferapp/n8n-nodes-buffer",
+      "description": "n8n nodes for Buffer - Create and manage ideas and posts in your Buffer account",
+      "category": "utilities",
+      "npmUrl": "https://www.npmjs.com/package/@bufferapp/n8n-nodes-buffer",
+      "version": "3.8.5",
+      "maintainer": "GitHub Actions",
+      "repository": "git+https://github.com/bufferapp/buffer-n8n.git"
+    },
+    {
+      "name": "n8n-nodes-webpage-content-extractor",
+      "description": "Extracts the content from a given URL. Similar to the 'Reader' mode in your browser, it ignores headers, footers, banners, etc.",
+      "category": "web-scraping",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-webpage-content-extractor",
+      "version": "0.1.3",
+      "maintainer": "savjee",
+      "repository": "git+https://github.com/Savjee/n8n-nodes-webpage-content-extractor.git"
+    },
+    {
+      "name": "@mendable/n8n-nodes-firecrawl",
+      "description": "Official Firecrawl nodes for n8n - scrape, crawl, map, search, and extract data from websites. Supports AI Agent tool usage.",
+      "category": "ai-tools",
+      "npmUrl": "https://www.npmjs.com/package/@mendable/n8n-nodes-firecrawl",
+      "version": "2.2.0",
+      "maintainer": "GitHub Actions",
+      "repository": "git+https://github.com/firecrawl/n8n-nodes-firecrawl.git"
+    },
+    {
+      "name": "n8n-nodes-rd-station-crm",
+      "description": "n8n community node for RD Station CRM: API v1 (private token) and API v2 (OAuth2) — contacts, deals, organizations, tasks, notes, pipelines, stages, products, custom fields, sources, campaigns, loss reasons, users, teams and a real webhook trigger.",
+      "category": "ai-tools",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-rd-station-crm",
+      "version": "2.5.0",
+      "maintainer": "pexuleco",
+      "repository": "git+https://github.com/PedroHSGuimaraes/n8n-nodes-rd-station-crm.git"
+    },
+    {
+      "name": "n8n-nodes-evolution-go",
+      "description": "Evolution Go API is a REST API developed in Go to integrate WhatsApp with applications, offering support for multiple instances and advanced messaging features.",
+      "category": "communication",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-evolution-go",
+      "version": "1.0.4",
+      "maintainer": "oriondesign",
+      "repository": "git+https://github.com/Administrador/n8n-nodes-evo-go.git"
+    },
+    {
+      "name": "@langfuse/n8n-nodes-langfuse",
+      "description": "Langfuse nodes for n8n",
+      "category": "utilities",
+      "npmUrl": "https://www.npmjs.com/package/@langfuse/n8n-nodes-langfuse",
+      "version": "0.2.3",
+      "maintainer": "marcklingen",
+      "repository": "git+https://github.com/langfuse/n8n-nodes-langfuse.git"
+    },
+    {
+      "name": "n8n-nodes-transcript-lol",
+      "description": "n8n community node for Transcript.lol - AI-powered audio and video transcription service",
+      "category": "ai-tools",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-transcript-lol",
+      "version": "0.3.3",
+      "maintainer": "pkpio",
+      "repository": "git+https://github.com/transcript-lol/n8n-nodes-transcript-lol.git"
+    },
+    {
+      "name": "n8n-nodes-mtai-zalo-test-trial",
+      "description": "Các node hỗ trợ Zalo cho n8n",
+      "category": "ai-tools",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-mtai-zalo-test-trial",
+      "version": "1.2.1",
+      "maintainer": "dangminhtaivietinsoft",
+      "repository": ""
+    },
+    {
+      "name": "n8n-nodes-thong-zalo-test-trial",
+      "description": "Các node hỗ trợ Zalo cho n8n",
+      "category": "utilities",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-thong-zalo-test-trial",
+      "version": "0.1.182",
+      "maintainer": "vanthong0404",
+      "repository": ""
     },
     {
       "name": "@devlikeapro/n8n-nodes-chatwoot",
@@ -31,13 +220,31 @@
       "repository": "git+https://github.com/open-pix/n8n-nodes-openpix.git"
     },
     {
-      "name": "n8n-nodes-bitrix",
-      "description": "n8n node for bitrix rest api",
+      "name": "n8n-nodes-globals",
+      "description": "N8N community node that allows users to create global constants and use them in all their workflows",
       "category": "utilities",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-bitrix",
-      "version": "1.3.0",
-      "maintainer": "dewocom",
-      "repository": "git+https://github.com/dewocom/n8n-nodes-bitrix.git"
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-globals",
+      "version": "1.1.0",
+      "maintainer": "umanamente",
+      "repository": "git+https://github.com/umanamente/n8n-nodes-globals.git"
+    },
+    {
+      "name": "n8n-nodes-merge",
+      "description": "n8n community nodes for Merge - connect AI agents to Merge Tool Packs via Agent Handler and use any LLM provider via Merge Gateway chat models",
+      "category": "communication",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-merge",
+      "version": "0.3.1",
+      "maintainer": "GitHub Actions",
+      "repository": "git+https://github.com/merge-api/n8n-nodes-merge.git"
+    },
+    {
+      "name": "n8n-nodes-instagram-token",
+      "description": "N8N nodes for Instagram API integration with access token authentication",
+      "category": "utilities",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-instagram-token",
+      "version": "2.4.2",
+      "maintainer": "robsonmilioli",
+      "repository": "git+https://github.com/r-milioli/n8n-nodes-insta-accessToken.git"
     },
     {
       "name": "n8n-nodes-pdfkit",
@@ -49,229 +256,22 @@
       "repository": "git+https://github.com/bramkn/n8n-nodes-pdfkit.git"
     },
     {
-      "name": "n8n-nodes-mcp",
-      "description": "MCP nodes for n8n ",
-      "category": "ai-tools",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-mcp",
-      "version": "0.1.37",
-      "maintainer": "GitHub Actions",
-      "repository": "git+https://github.com/nerding-io/n8n-nodes-mcp.git"
-    },
-    {
-      "name": "n8n-nodes-serpapi",
-      "description": "Official n8n node for SerpApi",
+      "name": "n8n-nodes-browserflow",
+      "description": "Browserflow for n8n connects Browserflow automations to n8n, with support for endpoint-based web automation and existing Browserflow workflow actions.",
       "category": "web-scraping",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-serpapi",
-      "version": "0.1.10",
-      "maintainer": "serpapi",
-      "repository": "git+https://github.com/serpapi/n8n-nodes-serpapi.git"
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-browserflow",
+      "version": "2.0.1",
+      "maintainer": "browserflow",
+      "repository": "git+https://github.com/Browserflow-io/browserflow-n8n.git"
     },
     {
-      "name": "@searchapi/n8n-nodes-searchapi",
-      "description": "SearchApi.io nodes for n8n",
-      "category": "web-scraping",
-      "npmUrl": "https://www.npmjs.com/package/@searchapi/n8n-nodes-searchapi",
-      "version": "2.0.4",
-      "maintainer": "searchapi_team",
-      "repository": "git+https://github.com/SearchApi/n8n-nodes-searchapi.git"
-    },
-    {
-      "name": "n8n-nodes-templated",
-      "description": "n8n node to automate the generation of images, videos, and PDFs with Templated (https://templated.io).",
-      "category": "document",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-templated",
-      "version": "0.4.5",
-      "maintainer": "templated.io",
-      "repository": "git+https://github.com/templated-io/n8n-nodes-templated.git"
-    },
-    {
-      "name": "n8n-nodes-palatine-speech",
-      "description": "n8n node for integrating Palatine Speech API into workflow",
+      "name": "n8n-nodes-aiscraper",
+      "description": "n8n node to call Parsera API for AI Scraping",
       "category": "ai-tools",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-palatine-speech",
-      "version": "1.1.1",
-      "maintainer": "palatine_zealot",
-      "repository": "git+https://github.com/PalatineVision/n8n-nodes-palatine-speech.git"
-    },
-    {
-      "name": "@pdfgeneratorapi/n8n-nodes-pdf-generator-api",
-      "description": "PDF Generator API Node for n8n",
-      "category": "document",
-      "npmUrl": "https://www.npmjs.com/package/@pdfgeneratorapi/n8n-nodes-pdf-generator-api",
-      "version": "0.4.0",
-      "maintainer": "taneltahepold",
-      "repository": "git+https://github.com/pdfgeneratorapi/n8n-nodes-pdf-generator-api.git"
-    },
-    {
-      "name": "n8n-nodes-pdf4me",
-      "description": "n8n community node for PDF4me API integration",
-      "category": "document",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-pdf4me",
-      "version": "2.3.1",
-      "maintainer": "GitHub Actions",
-      "repository": "git+https://github.com/pdf4me/n8n-nodes-pdf4me.git"
-    },
-    {
-      "name": "n8n-nodes-rd-station-crm",
-      "description": "Nós personalizados do n8n para integração com a API do RD Station CRM (v1)",
-      "category": "utilities",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-rd-station-crm",
-      "version": "1.3.1",
-      "maintainer": "pexuleco",
-      "repository": "git+https://github.com/rdstation/n8n-nodes-rd-station-crm.git"
-    },
-    {
-      "name": "n8n-nodes-globals",
-      "description": "N8N community node that allows users to create global constants and use them in all their workflows",
-      "category": "utilities",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-globals",
-      "version": "1.1.0",
-      "maintainer": "umanamente",
-      "repository": "git+https://github.com/umanamente/n8n-nodes-globals.git"
-    },
-    {
-      "name": "n8n-nodes-pdfco",
-      "description": "Pdf.co nodes for n8n",
-      "category": "document",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-pdfco",
-      "version": "1.0.8",
-      "maintainer": "artifex-dev",
-      "repository": "git+https://github.com/pdfdotco/n8n-nodes-pdfco.git"
-    },
-    {
-      "name": "@winth03/n8n-nodes-minio",
-      "description": "n8n node wrapper for the official MinIO JavaScript SDK",
-      "category": "utilities",
-      "npmUrl": "https://www.npmjs.com/package/@winth03/n8n-nodes-minio",
-      "version": "1.3.0",
-      "maintainer": "winth03",
-      "repository": "git+https://github.com/winth03/n8n-nodes-minio.git"
-    },
-    {
-      "name": "n8n-nodes-placid",
-      "description": "n8n node to interact with Placid API for creative generation",
-      "category": "utilities",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-placid",
-      "version": "0.1.6",
-      "maintainer": "placidapp",
-      "repository": "git+https://github.com/placidapp/n8n-nodes-placid.git"
-    },
-    {
-      "name": "n8n-nodes-upload-post",
-      "description": "n8n community node for Upload Post",
-      "category": "utilities",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-upload-post",
-      "version": "0.1.48",
-      "maintainer": "upload-post",
-      "repository": "git+https://github.com/Upload-Post/n8n-nodes-upload-post.git"
-    },
-    {
-      "name": "@apify/n8n-nodes-apify",
-      "description": "n8n nodes for Apify",
-      "category": "utilities",
-      "npmUrl": "https://www.npmjs.com/package/@apify/n8n-nodes-apify",
-      "version": "0.6.10",
-      "maintainer": "GitHub Actions",
-      "repository": "git+https://github.com/apify/n8n-nodes-apify.git"
-    },
-    {
-      "name": "n8n-nodes-businessmap",
-      "description": "An n8n community node package that integrates with Businessmap's REST API for CRUD operations on boards, cards and workflow artifacts across enterprise environments.",
-      "category": "utilities",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-businessmap",
-      "version": "1.1.1",
-      "maintainer": "GitHub Actions",
-      "repository": "git+https://github.com/kanbanize/n8n-nodes-businessmap.git"
-    },
-    {
-      "name": "n8n-nodes-yepcode",
-      "description": "Custom n8n node module for YepCode",
-      "category": "utilities",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-yepcode",
-      "version": "1.1.0",
-      "maintainer": "yepcode",
-      "repository": "git+https://github.com/yepcode/n8n-nodes-yepcode.git"
-    },
-    {
-      "name": "n8n-nodes-a2a",
-      "description": "n8n community node for A2A (Account to Account) transfers, account management, and Google Agent2Agent protocol communication with advanced features including file upload, custom JSON fields, custom requests, and streaming support",
-      "category": "document",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-a2a",
-      "version": "0.4.0",
-      "maintainer": "bruno.growthsales",
-      "repository": "git+https://github.com/bruno-growthsales/n8n-nodes-a2a.git"
-    },
-    {
-      "name": "n8n-nodes-kipps",
-      "description": "Custom Kipps.ai integration node for n8n — Chatbot, Voice Agent & WhatsApp in one node",
-      "category": "communication",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-kipps",
-      "version": "1.1.0",
-      "maintainer": "kipps.ai",
-      "repository": "git+https://github.com/KIPPS-AI/n8n-nodes-kipps.git"
-    },
-    {
-      "name": "n8n-nodes-evolution-api-media-downloader",
-      "description": "Download Media from Evolution API data message",
-      "category": "communication",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-evolution-api-media-downloader",
-      "version": "0.1.0",
-      "maintainer": "betorcs",
-      "repository": "git+https://github.com/betorcs/n8n-nodes-evolution-api-media-downloader.git"
-    },
-    {
-      "name": "n8n-nodes-mtai-zalo-test-trial",
-      "description": "Các node hỗ trợ Zalo cho n8n",
-      "category": "ai-tools",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-mtai-zalo-test-trial",
-      "version": "1.2.1",
-      "maintainer": "dangminhtaivietinsoft",
-      "repository": ""
-    },
-    {
-      "name": "n8n-nodes-transcript-lol",
-      "description": "n8n community node for Transcript.lol - AI-powered audio and video transcription service",
-      "category": "ai-tools",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-transcript-lol",
-      "version": "0.3.3",
-      "maintainer": "pkpio",
-      "repository": "git+https://github.com/transcript-lol/n8n-nodes-transcript-lol.git"
-    },
-    {
-      "name": "@asaasbr/n8n-nodes-asaas",
-      "description": "n8n nodes for integrating with the Asaas API",
-      "category": "utilities",
-      "npmUrl": "https://www.npmjs.com/package/@asaasbr/n8n-nodes-asaas",
-      "version": "1.1.3",
-      "maintainer": "asaas-pagamentos",
-      "repository": "git+https://github.com/asaasdev/n8n-plugin-asaas.git"
-    },
-    {
-      "name": "n8n-nodes-thong-zalo-test-trial",
-      "description": "Các node hỗ trợ Zalo cho n8n",
-      "category": "utilities",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-thong-zalo-test-trial",
-      "version": "0.1.182",
-      "maintainer": "vanthong0404",
-      "repository": ""
-    },
-    {
-      "name": "n8n-nodes-chatwoot",
-      "description": "This is an n8n community node. It lets you use ChatWoot in your n8n workflows.",
-      "category": "communication",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-chatwoot",
-      "version": "0.1.40",
-      "maintainer": "hugodeco",
-      "repository": "git+https://github.com/sufficit/n8n-nodes-chatwoot.git"
-    },
-    {
-      "name": "n8n-nodes-kommo",
-      "description": "n8n node for Kommo Api",
-      "category": "utilities",
-      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-kommo",
-      "version": "0.0.16",
-      "maintainer": "yatolstoy",
-      "repository": "git+https://github.com/yatolstoy/n8n-node-kommo.git"
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-aiscraper",
+      "version": "0.3.1",
+      "maintainer": "raznem",
+      "repository": "git+https://github.com/parsera-labs/n8n-parsera.git"
     }
   ]
 }
